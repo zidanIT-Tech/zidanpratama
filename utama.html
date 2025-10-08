@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Zidan's Portfolio - Web Developer with neon aesthetics">
+  <link rel="stylesheet" href="style.css">
+  <title>Zidan • Welcome</title>
+</head>
+
+<body>
+  <div id="app" style="overflow: hidden;">
+    <section id="hero" class="section hero" data-reveal>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>🌠<br /><a href="#" data-en="Welcome" data-id="Selamat Datang">Welcome</a></h1>
+          <p class="tagline" data-en="Web Developer • Frontend" data-id="Web Developer • Frontend">Web Developer • Frontend</p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="portofolio.html" data-en="View Portfolio" data-id="Lihat Portfolio">View Portfolio</a>
+            <a class="btn btn-ghost" target="_blank" rel="noreferrer noopener" href="https://github.com/zidanit-tech">Github</a>
+            <button class="icon-btn lang-toggle" id="langToggle" aria-label="Toggle language">🇮🇩</button>
+          </div>
+        </div>
+        <div class="hero-image" data-reveal="scale" data-stagger="2">
+          <div class="image-container">
+            <img src="zidan.jpg" alt="Zidan - Web Developer" class="profile-image">
+            <div class="image-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script type="module" src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

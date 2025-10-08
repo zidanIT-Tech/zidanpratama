@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Zidan - Web Developer with a neon aesthetic.">
+  <link rel="stylesheet" href="style.css">
+  <title>Zidan • Portfolio</title>
+</head>
+
+<body>
+  <div id="app">
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="../utama.html">Zidan</a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#about" data-en="About" data-id="Tentang">About</a>
+          <a href="#projects" data-en="Projects" data-id="Proyek">Projects</a>
+          <a href="#skills" data-en="Skills" data-id="Keahlian">Skills</a>
+          <a href="#contact" data-en="Contact" data-id="Kontak">Contact</a>
+          <button class="icon-btn lang-toggle" id="langToggle" aria-label="Toggle language">🇮🇩</button>
+        </div>
+      </nav>
+    </header>
+
+    <section id="hero" class="section hero" data-reveal>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>🌠<br /><a href="#">Zidan</a></h1>
+          <p class="tagline" data-en="Web Developer • Frontend"
+            data-id="Web Developer • Frontend">Web Developer • Frontend
+          </p>
+        </div>
+        <div class="hero-image" data-reveal="scale" class="stagger-2">
+          <div class="image-container">
+            <img src="../image/zidan.jpg" alt="Zidan - Web Developer" class="profile-image">
+            <div class="image-glow"></div>
+          </div>
+        </div>
+        <!-- <div class="cta-group">
+            <a class="btn btn-secondary" href="utama.html">←</a>
+            <a class="btn btn-ghost" target="_blank" rel="noreferrer noopener"
+              href="https://api.whatsapp.com/send/?phone=%2B6282350147795&text=Hello%20Zidan&type=phone_number&app_absent=0">WhatsApp</a>
+        </div> -->
+      </div>
+    </section>
+
+    <section id="about" class="section about" data-reveal="fade-up">
+      <div class="container">
+        <h2 data-reveal="fade-down" class="stagger-1" data-en="About" data-id="Tentang">About</h2>
+        <p data-reveal="fade-up" class="stagger-2"
+          data-en="Hello! My name is Muhammad Zidan Pratama, a student in Grade XI PPLG 1 at SMKN 7 Samarinda, with a big dream of becoming a Full Stack Programmer. I have mastered the fundamentals of web development using HTML, CSS, PHP, JavaScript, MySQL, and Bootstrap 5, and I am continuously improving my skills by learning Laravel and other modern frameworks.
+          I aspire to become a Senior Programmer or a CEO in the future, as well as a mentor for the younger generation through social media or blogging. Beyond the world of technology, I also have a noble dream — to take my parents to the Holy Land, Makkah, and to become a philanthropist who brings benefits to many people.
+          For me, learning programming is not just a skill, but a path toward a better future, built on hard work, dedication, and spiritual purpose."
+          data-id="Halo! Saya Muhammad Zidan Pratama, seorang pelajar kelas XI PPLG 1 di SMKN 7 Samarinda yang memiliki impian besar untuk menjadi seorang Full Stack Programmer. Saya sudah menguasai dasar-dasar pengembangan web menggunakan HTML, CSS, PHP, JavaScript, MySQL, dan Bootstrap 5, serta terus mengembangkan kemampuan saya dengan Laravel dan framework modern lainnya. Saya bercita-cita untuk menjadi Senior Programmer atau CEO di masa depan, sekaligus menjadi mentor bagi generasi muda melalui media sosial atau blog. Selain dunia teknologi, saya juga memiliki impian mulia untuk membawa kedua orang tua ke Tanah Suci, Mekkah, serta menjadi seorang dermawan yang bermanfaat bagi banyak orang. Bagi saya, belajar pemrograman bukan sekadar keterampilan, tetapi jalan menuju masa depan yang lebih baik, penuh kerja keras, dan bernilai ibadah.">
+          Hello! My name is Muhammad Zidan Pratama, a student in
+          Grade XI PPLG 1 at SMKN 7 Samarinda, with a big dream of becoming a Full Stack Programmer. I have mastered the
+          fundamentals of web development using HTML, CSS, PHP, JavaScript, MySQL, and Bootstrap 5, and I am
+          continuously improving my skills by learning Laravel and other modern frameworks.
+
+          I aspire to become a Senior Programmer or a CEO in the future, as well as a mentor for the younger generation
+          through social media or blogging. Beyond the world of technology, I also have a noble dream — to take my
+          parents to the Holy Land, Makkah, and to become a philanthropist who brings benefits to many people.
+
+          For me, learning programming is not just a skill, but a path toward a better future, built on hard work,
+          dedication, and spiritual purpose.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects" data-reveal="fade-up">
+      <div class="container">
+        <h2 data-reveal="fade-down" class="stagger-1" data-en="Projects" data-id="Proyek">Projects</h2>
+
+        <!-- Project Slider -->
+        <div class="project-slider" data-reveal="fade-up" class="stagger-2">
+          <div class="slider-container">
+            <div class="slider-track" id="sliderTrack">
+              <!-- Project 1 -->
+              <article class="card slide">
+                <div class="project-image">
+                  <img src="../image/perpustakaan.png" alt="Web Perpustakaan Project">
+                </div>
+                <h3 data-en="Web Perpustakaan" data-id="Web Perpustakaan">Web Perpustakaan</h3>
+                <p data-en="Digital library management system with book catalog, borrowing system, and user management."
+                  data-id="Sistem manajemen perpustakaan digital dengan katalog buku, sistem peminjaman, dan manajemen pengguna.">
+                  Digital library management system with book catalog, borrowing system, and user management.</p>
+                <div class="project-buttons">
+                  <a class="btn btn-secondary" href="#" data-en="View" data-id="Lihat">View</a>
+                  <a class="btn btn-secondary" href="#" data-en="Code" data-id="Kode">Code</a>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="card slide">
+                <div class="project-image">
+                  <img src="../image/portosim.png" alt="Portfolio Simpel Project">
+                </div>
+                <h3 data-en="Portfolio Simpel" data-id="Portfolio Simpel">Portfolio Simpel</h3>
+                <p data-en="Clean and minimal portfolio website with responsive design and smooth animations."
+                  data-id="Website portfolio yang bersih dan minimalis dengan desain responsif dan animasi yang halus.">
+                  Clean and minimal portfolio website with responsive design and smooth animations.</p>
+                <div class="project-buttons">
+                  <a class="btn btn-secondary" href="https://zidan.hktekno.my.id/" target="_blank" data-en="View"
+                    data-id="Lihat">View</a>
+                  <a class="btn btn-secondary" href="https://github.com/zidanIT-Tech/PortofolioLaravel" target="_blank"
+                    data-en="Code" data-id="Kode">Code</a>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="card slide">
+                <div class="project-image">
+                  <img src="../image/berita.png" alt="Web Portal Berita Project">
+                </div>
+                <h3 data-en="Web Portal Berita" data-id="Web Portal Berita">Web Portal Berita</h3>
+                <p data-en="News portal website with article management, categories, and real-time updates."
+                  data-id="Website portal berita dengan manajemen artikel, kategori, dan pembaruan real-time.">News
+                  portal website with article management, categories, and real-time updates.</p>
+                <div class="project-buttons">
+                  <a class="btn btn-secondary" href="https://zidanberita.hktekno.my.id/" target="_blank" data-en="View"
+                    data-id="Lihat">View</a>
+                  <a class="btn btn-secondary" href="https://github.com/zidanIT-Tech/PortalBerita" target="_blank"
+                    data-en="Code" data-id="Kode">Code</a>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="card slide">
+                <div class="project-image">
+                  <img src="../image/gombalan.png" alt="Gombalan AI Project">
+                </div>
+                <h3 data-en="Gombalan AI" data-id="Gombalan AI">Gombalan AI</h3>
+                <p data-en="Random romantic words generator that creates personalized sweet messages when you input a name."
+                  data-id="Generator kata-kata romantis acak yang membuat pesan manis personalisasi saat memasukkan nama.">
+                  Random romantic words generator that creates personalized sweet messages when you input a name.</p>
+                <div class="project-buttons">
+                  <a class="btn btn-secondary" href="https://zidanit-tech.github.io/chatbotai/" target="_blank"
+                    data-en="View" data-id="Lihat">View</a>
+                  <a class="btn btn-secondary" href="https://github.com/zidanIT-Tech/chatbotai" target="_blank"
+                    data-en="Code" data-id="Kode">Code</a>
+                </div>
+              </article>
+
+              <!-- Project 5 -->
+              <!-- <article class="card slide">
+                <div class="project-image">
+                  <img src="" alt="Task Management App">
+                </div>
+                <h3 data-en="Task Management App" data-id="Aplikasi Manajemen Tugas">Task Management App</h3>
+                <p data-en="Collaborative task management application with real-time updates and team collaboration features."
+                  data-id="Aplikasi manajemen tugas kolaboratif dengan pembaruan real-time dan fitur kolaborasi tim.">Collaborative task management application with real-time updates and team collaboration features.</p>
+                <div class="project-buttons">
+                  <a class="btn btn-secondary" href="#" data-en="View" data-id="Lihat">View</a>
+                  <a class="btn btn-secondary" href="#" data-en="Code" data-id="Kode">Code</a>
+                </div>
+              </article> -->
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills" data-reveal="fade-up">
+      <div class="container">
+        <h2 data-reveal="fade-down" class="stagger-1" data-en="Skills" data-id="Keahlian">Skills</h2>
+        <ul class="skill-list">
+          <li data-reveal="fade-left" class="stagger-2"><span data-en="HTML" data-id="HTML">HTML</span> <button
+              class="info-btn" data-skill="HTML"
+              data-desc="Markup untuk struktur halaman web, semantik, aksesibilitas, dan SEO.">i</button></li>
+          <li data-reveal="fade-right" class="stagger-3"><span data-en="CSS" data-id="CSS">CSS</span> <button
+              class="info-btn" data-skill="CSS"
+              data-desc="Styling responsif, Flexbox, Grid, animasi, dan desain modern (glassmorphism, neon).">i</button>
+          </li>
+          <li data-reveal="fade-left" class="stagger-4"><span data-en="JavaScript"
+              data-id="JavaScript">JavaScript</span> <button class="info-btn" data-skill="JavaScript"
+              data-desc="Interaktivitas, DOM, fetch API, modularitas ES6+, dan performance tuning.">i</button></li>
+          <li data-reveal="fade-right" class="stagger-5"><span data-en="Laravel" data-id="Laravel">Laravel</span>
+            <button class="info-btn" data-skill="Laravel"
+              data-desc="Framework PHP untuk backend, MVC pattern, Eloquent ORM, dan API development.">i</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" data-reveal="fade-up">
+      <div class="container">
+        <h2 data-reveal="fade-down" class="stagger-1" data-en="Contact" data-id="Kontak">Contact</h2>
+        <p data-reveal="fade-up" class="stagger-2"
+          data-en="Want to collaborate or say hi? Reach me on WhatsApp or email."
+          data-id="Ingin berkolaborasi atau menyapa? Hubungi saya melalui WhatsApp atau email.">Want to collaborate or
+          say hi? Reach me on WhatsApp or email.</p>
+        <div class="cta-group" data-reveal="scale" class="stagger-3">
+          <a class="btn btn-primary" target="_blank" rel="noreferrer noopener"
+            href="https://github.com/zidanit-tech"
+            data-en="Github" data-id="Github">Github</a>
+          <a class="btn btn-ghost" href="mailto:pratamazidan032@gmail.com" data-en="Email" data-id="Email">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p data-en="© 2024 Zidan. All Rights Reserved." data-id="© 2024 Zidan. Semua Hak Dilindungi.">© <span
+            id="year"></span> Zidan. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <div id="skillModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <h3 id="modalTitle" data-en="Skill" data-id="Keahlian">Skill</h3>
+      <p id="modalDesc" data-en="Description" data-id="Deskripsi">Description</p>
+    </div>
+  </div>
+
+  <div id="imageModal" class="image-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="image-modal-content">
+      <button class="image-modal-close" id="imageModalClose" aria-label="Close">✕</button>
+      <img id="modalImage" src="" alt="Project Image">
+      <div class="image-modal-info">
+        <h3 id="modalImageTitle"></h3>
+        <p id="modalImageDesc"></p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
